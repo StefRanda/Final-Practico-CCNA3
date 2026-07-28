@@ -1,4 +1,5 @@
-<img width="1912" height="1075" alt="image" src="https://github.com/user-attachments/assets/0dbaad54-e653-4548-b069-882d781af330" /><img width="1912" height="1075" alt="image" src="https://github.com/user-attachments/assets/80674f7a-664e-4115-a236-a63ce3b8f90c" />Cooperativa de Agua - Infraestructura de Red Empresarial (Packet Tracer)
+><img width="1912" height="1075" alt="image" src="https://github.com/user-attachments/assets/80674f7a-664e-4115-a236-a63ce3b8f90c" />Cooperativa de Agua - Infraestructura de Red Empresarial (Packet Tracer)
+
 Descripción
 
 Este proyecto corresponde a mi trabajo práctico final, desarrollado en equipo, para la materia Enterprise Networking, Security and Automation (CCNA 3).
